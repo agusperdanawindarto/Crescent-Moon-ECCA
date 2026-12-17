@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.ckpt
+*.rar
+*.zip
+01_DATASET/
+00_PROTOCOL/
+.env
